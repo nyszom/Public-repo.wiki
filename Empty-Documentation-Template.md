@@ -99,7 +99,7 @@ Created by [Author], last updated on [YYYY‑MM‑DD] · [optional: X minute rea
   | [GET_KEY_PREFIX / utility methods]            | [Key assignment logic, defaults]                                            |
   | …                                             | …                                                                           |
 
-- Parameters
+- Attributes/Parameters
   | Parameter ID / Name | Description                                 |
   |---------------------|---------------------------------------------|
   | [PLANT]             | [Plant number]                              |
@@ -107,49 +107,13 @@ Created by [Author], last updated on [YYYY‑MM‑DD] · [optional: X minute rea
   | [USER_AGENT]        | [Agent executing last WF step / context]    |
   | …                   | …                                           |
 
-- Dependencies
-  | From-Entity Type | From Attribute | Logical ID           | Table Processing                 | Not init. | No trigger |
-  |------------------|----------------|----------------------|----------------------------------|-----------|-----------|
-  | [YPDCRCOMP]      | [YPDCMPNO]     | [YPDCRCOMP_TAB]      | [Whole table / Each row]         | [☐/☒]     | [☐/☒]     |
-  | [YPDCRHDR]       | [YPDCRBTSZ]    | [YPDCRBTSZ]          | [Each row]                       | [☐/☒]     | [☐/☒]     |
-  | …                | …              | …                    | …                                | …         | …         |
+- Business Logic
 
-- Entity/Parameter Mapping
-  | Logical ID      | Characteristic Value / Source Entity |
-  |-----------------|--------------------------------------|
-  | [SRC_ENTITY]    | [e.g., YPDFRHDR / YPDFRCMP]          |
-  | …               | …                                    |
-
-- Business Rules and Logic
-
-  <!-- Describe the processing logic clearly with bullet points. Separate ROH/Premix or other branching logic if applicable. -->
-  - Initialization / pre-checks:
-    - [e.g., read plant from parameter; determine org unit; match last WF agent; etc.]
-  - Component handling:
-    - ROH:
-      - [Read component from premix; determine type and UoM; perform conversion; update transient fields (e.g., KMPME, KMPMG).]
-    - Non-ROH:
-      - [Resolve premix relations; use multiplicity and EACH as unit; update plant component attributes.]
-  - Copy/Sync rules:
-    - [e.g., copy components/specifications from snapshot; add missing; remove invalid.]
-    - Special cases:
-      - [e.g., CO2 parameters: replicate only comment; skip min/max values.]
-  - Restrictions:
-    - [e.g., consider only production plants; exclude components used as premix; reference customizing tables.]
-
-- Updated Attributes (Results)
-  - [KMPMG] – [Component quantity]
-  - [KMPME] – [Unit of measure]
-  - [YPDCPOSTP] – [Item Category]
-  - [YPDCROHR] – [VDS ROH Number]
-  - [YPDCRPXR] – [VDS Premix Number]
-  - [YPDCRSPBS] – [Main batch size SP]
-  - [Any UI flags or field properties if applicable]
+  <!-- Describe the processing logic clearly with bullet points.-->
 
 - Customizing / Tables Referenced
-  - [YOMM_MDGM_COPACK] – [Org unit resolution]
-  - [YOMD_MDGM_PLANT] – [Production plant indicator]
-  - [YOMD_PDX_CMP_RND] – [Rounding rules]
+  - [YYMDG_CONFIG_TAB] – [Configuration of...]
+  - [T001W] – [Plants]
   - [Other relevant tables]
 
 - Error Handling and Validation
