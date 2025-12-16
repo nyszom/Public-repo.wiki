@@ -1,6 +1,6 @@
 # [ABAP Docu Number] – [Document Title]
 
-Created by [Author], last updated on [YYYY‑MM‑DD] · [optional: X minute read]
+Created by [Author], last updated on [YYYY‑MM‑DD]
 
 ## Header
 
