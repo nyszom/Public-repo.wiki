@@ -6,18 +6,18 @@ Created by [Author], last updated on [YYYY‑MM‑DD]
 
 | Field                         | Value                           |
 |------------------------------|---------------------------------|
-| ABAP Docu Number             | [e.g., DNMDG####]               |
-| SAP Package                  | [e.g., YO_MD_…]                 |
+| ABAP Docu Number             | [e.g., TS_MDG_####]               |
+| SAP Package                  | [e.g., YMDG_…]                 |
 | Technical Owner (Consultant) | [Full Name or @handle]          |
 | RB Responsible               | [Full Name]                     |
-| [optional: Application Area] | [e.g., MDG-M / VDS / VERP]      |
-| [optional: System/Module]    | [e.g., ECC / S4 / MDGM]         |
+| [optional: Application Area] | [e.g., MDG-M / Business Partner / MDG-F ]      |
+| [optional: System/Module]    | [e.g., ECC / S4 / MDG]         |
 
 ## Change Log
 
 | Date        | Author                 | Dev. Number   | Description / Reason for Change                                                                 | References                 |
 |-------------|------------------------|---------------|---------------------------------------------------------------------------------------------------|----------------------------|
-| [YYYY-MM-DD]| [Name or @handle]      | [RBMDG####]   | [Short description of change]                                                                    | [Jira/INC/REQTASK IDs]     |
+| [YYYY-MM-DD]| [Name or @handle]      | [REQ00####]   | [Short description of change]                                                                    | [Jira/INC/REQTASK IDs]     |
 | …           | …                      | …             | …                                                                                                 | …                          |
 
 ## Table of Contents
