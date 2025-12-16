@@ -9,7 +9,6 @@ Created by [Author], last updated on [YYYY‑MM‑DD]
 | ABAP Docu Number             | [e.g., TS_MDG_####]               |
 | SAP Package                  | [e.g., YMDG_…]                 |
 | Technical Owner (Consultant) | [Full Name or @handle]          |
-| RB Responsible               | [Full Name]                     |
 | [optional: Application Area] | [e.g., MDG-M / Business Partner / MDG-F ]      |
 | [optional: System/Module]    | [e.g., ECC / S4 / MDG]         |
 
